@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/><meta content="#170d12" name="theme-color"/><title>Precious Treasure ♡</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;min-height:100%;background:#170d12}html{scroll-behavior:smooth;scroll-snap-type:y mandatory}body{font-family:Georgia,serif;overflow-x:hidden;overflow-y:auto}.slide{position:relative;flex:none;width:100%;height:100vh;height:100svh;height:100dvh;min-height:0;overflow:hidden;scroll-snap-align:start;isolation:isolate;display:grid;place-items:center;background:#211711}.backdrop{position:absolute;inset:-28px;z-index:-2;width:calc(100% + 56px);height:calc(100% + 56px);object-fit:cover;filter:blur(25px) brightness(.48) saturate(.85);transform:scale(1.05)}.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 53%;z-index:-1}.veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(20,9,10,.12),transparent 28%,transparent 78%,rgba(12,8,7,.18))}h1{position:absolute;z-index:2;top:clamp(25px,5.2vh,58px);left:50%;transform:translateX(-50%);width:min(94%,1180px);margin:0;text-align:center;color:#e32636;font-family:'Press Start 2P','Minecraft',monospace;font-size:clamp(20px,3.2vw,38px);font-weight:400;line-height:1.55;letter-spacing:-.045em;-webkit-text-stroke:1.5px #090606;paint-order:stroke fill;text-shadow:3px 4px 0 #090606,0 0 14px rgba(0,0,0,.55)}
+@media(max-width:700px){.slide{height:100vh;height:100svh;height:100dvh;min-height:0}.scene{object-fit:contain;object-position:center 57%;width:100%;height:100%}.backdrop{filter:blur(22px) brightness(.42) saturate(.82);transform:scale(1.04)}h1{top:max(24px,env(safe-area-inset-top));width:94%;font-size:clamp(15px,4.2vw,22px);line-height:1.65;letter-spacing:-.045em;-webkit-text-stroke:1.1px #090606;text-shadow:2px 3px 0 #090606,0 0 18px rgba(0,0,0,.7)}}
+
+.proposal-slide{position:relative;min-height:100svh;min-height:100dvh;scroll-snap-align:start;overflow:hidden;background:#1b1118;color:#fff;display:grid;place-items:center;padding:22px}
+.proposal-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.proposal-vignette{position:absolute;inset:0;background:linear-gradient(180deg,#09050b55,transparent 25%,transparent 72%,#09050b88);pointer-events:none}
+.proposal-bubble{position:absolute;z-index:3;top:calc(22px + env(safe-area-inset-top));left:16px;width:min(74%,330px);padding:13px 15px;background:#fff;color:#171017;border:3px solid #171017;border-radius:13px;box-shadow:5px 5px 0 #171017;font:clamp(10px,2.5vw,13px)/1.7 'Press Start 2P',monospace;}
+.proposal-bubble:after{content:"";position:absolute;left:24px;bottom:-12px;width:18px;height:18px;background:#fff;border-right:3px solid #171017;border-bottom:3px solid #171017;transform:rotate(45deg)}
+.halo-toggle{position:absolute;z-index:4;right:14px;top:calc(22px + env(safe-area-inset-top));display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid #ffffff80;border-radius:999px;background:#160d18c9;color:white;font:10px/1.2 'Press Start 2P',monospace;backdrop-filter:blur(8px)}
+.halo-toggle input{accent-color:#ffb9df;width:18px;height:18px}
+.halo{position:absolute;z-index:2;left:calc(29.3% - 28px);top:calc(36.5% - 8px);width:56px;height:16px;border:3px solid #fff3ad;border-radius:50%;box-shadow:0 0 8px #fff,0 0 18px #ffe78a,0 0 32px #ffb5e8;transform:rotate(-12deg);pointer-events:none;transition:opacity .25s,transform .25s}
+.halo.off{opacity:0;transform:rotate(-9deg) scale(.65)}
+.proposal-kicker{position:absolute;z-index:3;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff4dc;text-shadow:0 2px 9px #000;font:9px 'Press Start 2P',monospace;letter-spacing:1px}
+@media(min-width:700px){.proposal-slide{padding:36px}.proposal-art{object-fit:contain;background:#120b13}.proposal-bubble{left:5%;top:7%;}.halo{left:calc(50% - 200px);top:calc(36.5% - 9px);width:78px;height:21px;border-width:4px}}
+
+
+/* Slide 5 — a peek inside Red's dreams */
+.dream-slide{position:relative;min-height:100svh;min-height:100dvh;scroll-snap-align:start;overflow:hidden;background:#170d13;color:#fff;display:grid;place-items:center;padding:18px}
+.dream-blur{position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;filter:blur(22px) brightness(.48);transform:scale(1.08)}
+.dream-art{position:relative;z-index:1;width:100%;height:100%;max-height:100dvh;object-fit:contain;filter:drop-shadow(0 8px 24px #0009)}
+.dream-shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,#08040b66,transparent 28%,transparent 76%,#08040b55)}
+.dream-bubble{position:absolute;z-index:3;top:calc(20px + env(safe-area-inset-top));left:16px;width:min(78%,340px);padding:13px 15px;background:#fff;color:#171017;border:3px solid #171017;border-radius:13px;box-shadow:5px 5px 0 #171017;font:clamp(10px,2.5vw,13px)/1.7 'Press Start 2P',monospace}
+.dream-bubble:after{content:"";position:absolute;left:25px;bottom:-12px;width:18px;height:18px;background:#fff;border-right:3px solid #171017;border-bottom:3px solid #171017;transform:rotate(45deg)}
+.dream-kicker{position:absolute;z-index:3;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff4dc;text-shadow:0 2px 9px #000;font:9px 'Press Start 2P',monospace;letter-spacing:1px}
+@media(min-width:700px){.dream-slide{padding:28px}.dream-art{width:min(100%,1200px)}.dream-bubble{left:5%;top:7%}}
+</style><style>
+/* Slide three: the Random Fact Guy stage */
+.fact-slide{position:relative;isolation:isolate;width:100%;height:100vh;height:100svh;height:100dvh;min-height:650px;overflow:hidden;scroll-snap-align:start;background:#100b17;color:#fff;font-family:Georgia,serif}
+.fact-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:-2}
+.fact-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,5,13,.25),transparent 58%),linear-gradient(0deg,rgba(8,4,12,.35),transparent 45%)}
+.fact-neon{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid #ff5fc9;border-radius:9px;background:rgba(16,5,18,.76);box-shadow:0 0 8px #ff39bd,0 0 18px #ff39bd,inset 0 0 12px #ff39bd55;color:#ff8cdb;font:clamp(11px,2.7vw,17px)/1.35 'Press Start 2P',monospace;text-shadow:0 0 5px #ff55c8,0 0 13px #ff2fbb;letter-spacing:.02em}
+.fact-neon.big{top:7%;left:50%;transform:translateX(-50%);font-size:clamp(12px,3.3vw,20px);white-space:nowrap}
+.fact-neon.blue{top:27%;right:3%;max-width:56%;border-color:#62d9ff;color:#9ceaff;box-shadow:0 0 8px #21bfff,0 0 18px #21bfff,inset 0 0 12px #21bfff55;text-shadow:0 0 5px #4dd4ff,0 0 13px #21bfff;font-size:clamp(8px,2vw,12px)}
+.fact-neon input{appearance:none;width:34px;height:19px;flex:none;border-radius:20px;background:#514653;position:relative;cursor:pointer;box-shadow:inset 0 0 3px #000}
+.fact-neon input:before{content:'';position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:#ddd;transition:.2s}
+.fact-neon input:checked{background:#ff39bd;box-shadow:0 0 9px #ff39bd}.fact-neon input:checked:before{left:17px;background:white;box-shadow:0 0 6px white}
+.fact-neon.blue input:checked{background:#21bfff;box-shadow:0 0 9px #21bfff}
+.fact-neon.off{opacity:.22;filter:grayscale(1);box-shadow:none;text-shadow:none}
+.fact-neon.off .neon-word{opacity:.35}
+.fact-neon.blue{top:29%;right:2%;width:min(55%,300px)}
+.fact-neon.blue .neon-word{flex:1}
+.fact-dialog{position:absolute;left:3.5%;top:37%;width:min(49%,330px);padding:14px 13px 15px;background:#fff;color:#111;border:3px solid #20151b;border-radius:3px;box-shadow:5px 6px 0 #0008; font:clamp(8px,2.1vw,12px)/1.9 'Press Start 2P',monospace;overflow-wrap:anywhere}
+.fact-dialog:after{content:'';position:absolute;right:-12px;bottom:24px;width:18px;height:18px;background:#fff;border-right:3px solid #20151b;border-bottom:3px solid #20151b;transform:rotate(-45deg)}
+.fact-dialog strong{display:block;font-size:1.12em;line-height:1.8;margin-bottom:8px}
+.fact-caption{position:absolute;bottom:3.2%;left:0;right:0;text-align:center;color:#fff9;font:8px/1.5 'Press Start 2P',monospace;text-shadow:1px 2px #000}
+@media(max-width:430px){.fact-neon.big{top:7%;font-size:11px;padding:8px 9px;gap:6px}.fact-neon input{width:29px;height:17px}.fact-neon input:before{width:13px;height:13px}.fact-neon input:checked:before{left:14px}.fact-neon.blue{top:28%;right:2%;max-width:56%;padding:7px 7px;font-size:7px;gap:5px}.fact-dialog{top:39%;left:3%;width:48%;padding:10px 9px;font-size:7px;line-height:1.85}.fact-dialog strong{font-size:1.05em}}
+</style><style>html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;} body{-webkit-overflow-scrolling:touch;} img{max-width:100%;} @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}</style></head><body><main aria-label="Opening page" class="slide"><img alt="" aria-hidden="true" class="backdrop" decoding="async" fetchpriority="high" loading="eager" src="assets/image-01.webp"/><img alt="Two Roblox avatars sitting side by side beside a lake at sunset" class="scene" decoding="async" loading="eager" src="assets/image-01.webp"/><div aria-hidden="true" class="veil"></div><h1>Only for my most precious treasure</h1></main>
+<style>
+.song-slide{position:relative;isolation:isolate;display:grid;place-items:center;min-height:100vh;min-height:100svh;min-height:100dvh;padding:calc(30px + env(safe-area-inset-top)) 22px calc(24px + env(safe-area-inset-bottom));overflow:hidden;scroll-snap-align:start;background:radial-gradient(ellipse at 50% 28%,#612234 0%,#2a101e 48%,#100a12 100%);color:#fff}
+.song-slide:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 45%,transparent 0 28%,#09050b80 100%)}
+.song-inner{width:min(100%,420px);text-align:center;position:relative;z-index:2}
+.song-kicker{font:clamp(11px,3vw,13px)/1.7 'Press Start 2P',monospace;color:#ffb4c0;text-shadow:2px 2px #090609;margin:0 auto 20px;max-width:340px}
+.album-cover{width:clamp(190px,57vw,255px);aspect-ratio:1;object-fit:cover;display:block;margin:0 auto 18px;border:2px solid #f7c4ccaa;border-radius:12px;box-shadow:0 18px 48px #0009,0 0 28px #f06c8740}
+.track-title{font:clamp(13px,3.7vw,17px)/1.6 'Press Start 2P',monospace;color:#ffe8eb;text-shadow:2px 2px #090609;margin:0 0 5px}
+.track-artist{font:14px/1.5 Georgia,serif;color:#dcbac4;margin:0 0 19px}
+.player{padding:16px 17px 14px;border:1px solid #ffffff35;border-radius:16px;background:#100a14c9;box-shadow:0 14px 38px #0006;text-align:left;backdrop-filter:blur(10px)}
+.seek{width:100%;accent-color:#ff7189;display:block;margin:0;cursor:pointer}.seek:disabled{opacity:.5}
+.time-row{display:flex;justify-content:space-between;color:#e0c0c8;font:11px Georgia,serif;margin:8px 0 12px;font-variant-numeric:tabular-nums}
+.player-actions{display:flex;align-items:center;justify-content:center;gap:18px}
+.play-btn{width:50px;height:50px;border:1px solid #ffd2d9;border-radius:50%;background:#ed657e;color:#260d16;font-size:20px;cursor:pointer;box-shadow:0 5px 18px #ed657a55}
+.volume{width:90px;accent-color:#ff8297}
+.song-message{margin:19px auto 0;color:#f6dbe0;font:italic 17px/1.55 Georgia,serif;text-shadow:0 2px 8px #0008}
+.song-message strong{display:block;color:#ff9eae;font-weight:700;font-size:19px;margin-top:3px}
+.song-hearts{color:#ff8297;letter-spacing:5px;font-size:17px;margin-top:8px}
+.pixel-cat{position:absolute;right:22px;bottom:calc(17px + env(safe-area-inset-bottom));width:74px;height:72px;z-index:3;image-rendering:pixelated;filter:drop-shadow(0 5px 5px #0008)}
+.cat-head{transform-origin:50% 70%;animation:catLook 7s steps(1,end) infinite}
+.cat-heart{position:absolute;left:26px;top:1px;color:#ff8297;font-size:17px;opacity:0;animation:tameHearts 7s steps(1,end) infinite;text-shadow:0 0 8px #ff8197}
+.cat-heart.h2{left:42px;animation-delay:.18s}
+@keyframes catLook{0%,58%,100%{transform:rotate(0)}62%{transform:rotate(-9deg)}66%{transform:rotate(8deg)}70%{transform:rotate(0)}}
+@keyframes tameHearts{0%,70%,100%{opacity:0;transform:translateY(8px) scale(.7)}73%{opacity:1;transform:translateY(0) scale(1)}82%{opacity:1;transform:translateY(-17px) scale(1.08)}88%{opacity:0;transform:translateY(-25px) scale(.8)}}
+@media(max-height:740px){.song-kicker{margin-bottom:12px}.album-cover{width:min(48vh,210px);margin-bottom:12px}.track-artist{margin-bottom:12px}.song-message{margin-top:12px;font-size:15px}}
+@media(min-width:701px){.song-slide{padding:42px}.song-inner{width:min(100%,430px)}}
+</style>
+<section aria-label="Song for you" class="song-slide">
+<div class="song-inner">
+<p class="song-kicker">Baby, put on your headphones ♡</p>
+<img alt="The Ronettes — Be My Baby cover artwork" class="album-cover" decoding="async" loading="lazy" src="assets/image-02.webp"/>
+<h2 class="track-title">Be My Baby</h2>
+<p class="track-artist">The Ronettes</p>
+<div class="player">
+<input aria-label="Seek through song" class="seek" id="seek" max="1000" min="0" type="range" value="0"/>
+<div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+<div class="player-actions">
+<button aria-label="Play song" class="play-btn" id="playBtn" type="button">▶</button>
+<input aria-label="Volume" class="volume" id="volume" max="1" min="0" step="0.01" type="range" value="0.8"/>
+</div>
+</div>
+<p class="song-message">Some things are better with songs.<strong>Let it rip, baby ♡</strong></p>
+<div aria-hidden="true" class="song-hearts">♥　♡　♥</div>
+</div>
+<div aria-label="A little black Minecraft cat" class="pixel-cat">
+<svg aria-hidden="true" height="100%" shape-rendering="crispEdges" viewbox="0 0 80 76" width="100%">
+<g fill="#08080b">
+<rect height="21" width="42" x="18" y="42"></rect><rect height="15" width="10" x="13" y="48"></rect><rect height="15" width="10" x="54" y="48"></rect>
+<rect height="29" width="38" x="20" y="22"></rect><g class="cat-head"><rect height="31" width="46" x="16" y="17"></rect><path d="M17 23V7h13v10H25v6zM47 17V7h13v16h-7v-6z"></path>
+<rect fill="#f3dce1" height="5" width="6" x="24" y="29"></rect><rect fill="#f3dce1" height="5" width="6" x="48" y="29"></rect><rect fill="#b96b7c" height="4" width="6" x="36" y="36"></rect>
+</g>
+<path d="M58 52h8v-6h6v6h-5v7h-9z"></path>
+</g>
+<g fill="#fff"><rect height="3" width="3" x="25" y="30"></rect><rect height="3" width="3" x="49" y="30"></rect></g>
+</svg>
+<span class="cat-heart">♥</span><span class="cat-heart h2">♥</span>
+</div>
+<audio id="audio" preload="metadata" src="assets/be-my-baby.mp3"></audio>
+</section>
+<section aria-label="Random Fact Guy on stage" class="fact-slide">
+<img alt="A bespectacled avatar speaking to a crowd of Minecraft villagers on a lantern-lit stage" class="fact-bg" decoding="async" loading="lazy" src="assets/image-03.webp"/>
+<div aria-hidden="true" class="fact-shade"></div>
+<label class="fact-neon big" id="bigNeon"><span class="neon-word">RANDOM FACT GUY</span><input aria-label="Turn RANDOM FACT GUY neon sign on or off" checked="" data-neon="bigNeon" type="checkbox"/></label>
+<label class="fact-neon blue" id="blueNeon"><span class="neon-word">NOBODY ORDERED A YAP-PUCHINO</span><input aria-label="Turn NOBODY ORDERED A YAP-PUCHINO neon sign on or off" checked="" data-neon="blueNeon" type="checkbox"/></label>
+<aside class="fact-dialog"><strong>THERE WAS A COMEDY SHOW THAT STARTED BACK IN 1989.</strong>Its name was Mungerilal Ke Haseen Sapne. It's a story of an overworked person who starts daydreaming. One can also call it delusional at a point. Now, why is this related? Find ahead...</aside>
+<div class="fact-caption">THE VILLAGERS ARE ALL EARS.</div>
+</section>
+<section aria-label="The daydream proposal" class="proposal-slide">
+<img alt="The boy avatar kneels and proposes to Mimi in a flower meadow at sunset" class="proposal-art" decoding="async" loading="lazy" src="assets/image-04.webp"/>
+<div aria-hidden="true" class="proposal-vignette"></div>
+<div aria-hidden="true" class="halo" id="mimiHalo"></div>
+<label class="halo-toggle">MIMI'S HALO <input aria-label="Turn Mimi's halo on or off" checked="" id="haloSwitch" type="checkbox"/></label>
+<aside class="proposal-bubble">This is Red. Reds full-on delusional. The girl you see? Call her Mimi. Red loves dreaming about Mimi.</aside>
+<div class="proposal-kicker">A LITTLE DAYDREAM ♡</div>
+</section>
+<section aria-label="A peek inside Red's dreams" class="dream-slide">
+<img alt="" aria-hidden="true" class="dream-blur" decoding="async" loading="lazy" src="assets/image-05.webp"/>
+<img alt="Mimi kisses Red on the cheek while he still holds the open ruby ring box" class="dream-art" decoding="async" loading="lazy" src="assets/image-05.webp"/>
+<div aria-hidden="true" class="dream-shade"></div>
+<aside class="dream-bubble">This is a peek inside Red's dreams.</aside>
+<div class="dream-kicker">A PEEK INSIDE RED'S HEAD ♡</div>
+</section>
+<style>
+.story-extra{position:relative;width:100%;min-height:100svh;min-height:100dvh;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:#170d12;color:#fff;padding:clamp(18px,3vw,42px);scroll-snap-align:start}
+.story-extra .extra-bg{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;filter:blur(24px) brightness(.38);z-index:-2}
+.story-extra:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,5,9,.36),rgba(10,5,9,.12) 45%,rgba(10,5,9,.5));z-index:-1;pointer-events:none}
+.extra-inner{width:min(100%,1100px);display:flex;flex-direction:column;align-items:center;gap:18px;z-index:1}
+.extra-title{font-family:'Press Start 2P',monospace;font-size:clamp(13px,2vw,21px);line-height:1.8;text-align:center;color:#ff5368;text-shadow:3px 3px #16090c;margin:0 0 4px}
+.extra-image{display:block;width:100%;max-height:72vh;object-fit:contain;border:2px solid rgba(255,255,255,.22);border-radius:12px;box-shadow:0 18px 55px #0009}
+.extra-bubble{max-width:min(92%,760px);background:#fff8ed;color:#24151a;border:3px solid #24151a;border-radius:13px;padding:14px 18px;font-family:'Press Start 2P',monospace;font-size:clamp(9px,1.25vw,13px);line-height:2;text-align:center;box-shadow:5px 5px 0 #0008;white-space:pre-line}
+.extra-stack{width:min(100%,1000px);display:flex;flex-direction:column;gap:22px;align-items:center}
+.extra-stack .extra-image{max-height:none;max-height:76vh}
+.story-tall{min-height:100svh;height:auto;padding-top:38px;padding-bottom:38px}
+@media(max-width:650px){.story-extra{padding:16px}.extra-image{max-height:65svh}.extra-stack .extra-image{max-height:none}.extra-bubble{font-size:9px;line-height:1.9}.story-tall{padding-top:26px;padding-bottom:26px}}
+</style>
+<section aria-label="Mimi and the cats" class="story-extra">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-06.webp"/>
+<div class="extra-inner"><h2 class="extra-title">MIMI LOVES CATS ♡</h2>
+<img alt="Mimi surrounded by cats while Red drops his five scoops of ice cream" class="extra-image" decoding="async" loading="lazy" src="assets/image-06.webp"/>
+<div class="extra-bubble">Yep, he has dreamt about everything.
+
+Mimi loves cats
+Mimi also loves chocolate ice cream
+Red loves anything Mimi loves
+Red eats a lot
+Now see, he dropped all 5 scoops of his ice cream.</div></div>
+</section>
+<section aria-label="Mimi's birthday tank surprise" class="story-extra">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-07.webp"/>
+<div class="extra-inner"><h2 class="extra-title">A VERY RED BIRTHDAY ♡</h2>
+<img alt="Mimi surprising Red with a giant wrapped tank" class="extra-image" decoding="async" loading="lazy" src="assets/image-07.webp"/>
+<div class="extra-bubble">Today's Red's birthday. It's in the same month as Mimi's.
+Red thinks it's a sign.
+Red really loves tanks.
+SPOILER ALERT: Mimi loves Red too.
+SHE GOT HIM A TANK.
+But this fool is still eating.</div></div>
+</section>
+<section aria-label="Mimi's sick day and daisies" class="story-extra story-tall">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-08.webp"/>
+<div class="extra-inner"><h2 class="extra-title">A LITTLE CARE, A LOT OF LOVE ♡</h2>
+<div class="extra-stack">
+<img alt="Mimi is sick in bed while Red brings her chicken soup" class="extra-image" decoding="async" loading="lazy" src="assets/image-08.webp"/>
+<div class="extra-bubble">Mimi is sick today.
+Well, she looks cute when she's sick.
+Red cares about Mimi.
+Red made chicken soup.
+Mimi loves chicken soup now.</div>
+<img alt="Red brings Mimi a burger and daisies" class="extra-image" decoding="async" loading="lazy" src="assets/image-09.webp"/>
+<div class="extra-bubble">Mimi loves burgers. Well, so does Red.
+She loves daisies too. Red brought her both.
+Mimi is not sick anymore after seeing the burger.
+Yea, she loves him.</div>
+</div></div>
+</section>
+<section aria-label="Fireworks and a hug" class="story-extra story-tall">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-10.webp"/>
+<div class="extra-inner"><h2 class="extra-title">AND THEN CAME THE FIREWORKS ♡</h2>
+<div class="extra-stack">
+<img alt="Mimi riding on Red's shoulders beneath fireworks as Cupid shoots an arrow" class="extra-image" decoding="async" loading="lazy" src="assets/image-10.webp"/>
+<div class="extra-bubble">Mimi loves fireworks.
+Mimi is a dwarf tho (sorry shona, naraz mat hona).
+Mimi didn't hear a thing.
+Red is just happy she's on his shoulders.</div>
+<img alt="Red and Mimi hugging under the moon beside the TV Girl sign" class="extra-image" decoding="async" loading="lazy" src="assets/image-11.webp"/>
+<div class="extra-bubble">FIREWORKS WERE OVER.
+Mimi is clingy. So is Red.
+They both hug each other and NEVER LET GO. ♡</div>
+</div></div>
+</section>
+<script>
+(()=>{
+ const haloSwitch=document.getElementById("haloSwitch"),halo=document.getElementById("mimiHalo");
+ haloSwitch.addEventListener("change",()=>halo.classList.toggle("off",!haloSwitch.checked));
+ document.querySelectorAll('[data-neon]').forEach(control=>control.addEventListener('change',()=>{const sign=document.getElementById(control.dataset.neon);sign.classList.toggle('off',!control.checked)}));
+ const audio=document.getElementById('audio'),play=document.getElementById('playBtn'),seek=document.getElementById('seek'),now=document.getElementById('currentTime'),dur=document.getElementById('duration'),volume=document.getElementById('volume');
+ const fmt=t=>{if(!Number.isFinite(t))return '0:00';const m=Math.floor(t/60),s=Math.floor(t%60);return m+':'+String(s).padStart(2,'0')};
+ audio.volume=.8;
+ const updateDuration=()=>{if(Number.isFinite(audio.duration)&&audio.duration>0){dur.textContent=fmt(audio.duration);seek.max='1000';}};
+ audio.addEventListener('loadedmetadata',updateDuration);
+ audio.addEventListener('durationchange',updateDuration);
+ audio.addEventListener('canplay',updateDuration);
+ if(audio.readyState>=1)updateDuration();
+ audio.addEventListener('timeupdate',()=>{now.textContent=fmt(audio.currentTime);if(Number.isFinite(audio.duration)&&audio.duration>0)seek.value=Math.round(audio.currentTime/audio.duration*1000)});
+ play.addEventListener('click',()=>{if(audio.paused)audio.play().catch(()=>{});else audio.pause()});
+ audio.addEventListener('play',()=>{play.textContent='Ⅱ';play.setAttribute('aria-label','Pause song')});
+ audio.addEventListener('pause',()=>{play.textContent='▶';play.setAttribute('aria-label','Play song')});
+ audio.addEventListener('ended',()=>{play.textContent='▶';seek.value=0});
+ seek.addEventListener('input',()=>{if(Number.isFinite(audio.duration)&&audio.duration>0)audio.currentTime=(Number(seek.value)/1000)*audio.duration});
+ volume.addEventListener('input',()=>{audio.volume=Number(volume.value)});
+})();
+</script>
+<section aria-label="Mimi protects Red, and Red comforts Mimi" class="story-extra story-tall">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-12.webp"/>
+<div class="extra-inner">
+<h2 class="extra-title">WHO'S PROTECTING WHO? ♡</h2>
+<div class="extra-stack">
+<img alt="Mimi fearlessly carries Red while protecting him from a giant spider" class="extra-image" decoding="async" loading="lazy" src="assets/image-12.webp"/>
+<div class="extra-bubble">Red is scared of insects. So is Mimi.
+Until things are about her, man.
+Mimi protects Red.</div>
+<img alt="Mimi hugs Red tightly under the moon because she is scared of the dark" class="extra-image" decoding="async" loading="lazy" src="assets/image-13.webp"/>
+<div class="extra-bubble">UNLESS IT'S THE DARK.
+Mimi is scared of the dark. Red isn't.
+Mimi hugs Red whenever she's scared.
+Red just likes being held by her.
+
+(Sending virtual hugs to the real Mimi ♡)</div>
+</div></div>
+</section>
+<section aria-label="Red and Mimi's wedding" class="story-extra story-tall">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-14.webp"/>
+<div class="extra-inner">
+<h2 class="extra-title">A FOREVER KIND OF DREAM ♡</h2>
+<img alt="Red and Mimi getting married in a Minecraft cathedral, Mimi in her wedding gown" class="extra-image" decoding="async" loading="lazy" src="assets/image-14.webp"/>
+<div class="extra-bubble">This dude… sigh. 😭💍
+He even thought about marriage.
+Red loves Mimi so much that words give up, and his tears say everything. 🥹❤️
+Mimi is in a gown, and she looks absolutely heavenly. ✨
+Even the real Red is happy. ♡</div>
+</div></section>
+<section aria-label="Their happily ever after and the twins" class="story-extra story-tall">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-15.webp"/>
+<div class="extra-inner">
+<h2 class="extra-title">THEY BUILT A LITTLE CHAOS ♡</h2>
+<img alt="Red and Mimi hugging in their kitchen while their two children make a mess" class="extra-image" decoding="async" loading="lazy" src="assets/image-15.webp"/>
+<div class="extra-bubble">AFTER THE WEDDING… 💞
+Two maniacs. Two grown-up children. Still so in love that they forgot about the food on the stove. 😭🔥
+The twins? YES, THEIR CHILDREN. 👶👶
+They named them BIG MAC and WHOPPER DELUXE. 🍔🍟
+This is what happens when two big backs get married. 💀❤️</div>
+</div></section>
+<section aria-label="A letter from the real Red to the real Mimi" class="story-extra story-tall letter-section">
+<img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-16.webp"/>
+<div class="extra-inner">
+<h2 class="extra-title">NOW, LET’S TAKE A STEP OUT OF HIS DREAMS…</h2>
+<img alt="Red sitting beside Mimi, holding a letter he wants to read to her" class="extra-image" decoding="async" loading="lazy" src="assets/image-16.webp"/>
+<div class="letter-card">
+<div class="letter-kicker">A LETTER FROM THE REAL RED ♡</div>
+<p>Hey honey,</p><p>This is from the real Red to the real Mimi.</p><p>First of all, I really freaking love you, my baby girl. Now, on a serious note… AGAIN, I LOVE YOU SO MUCH!</p><p>And I wanna tell you something: you have nothing to be afraid of, baby. I'm always by your side, jaan. If anything ever goes wrong, you know whom to come running towards.</p><p>I haven't opened up to anyone in a while, and when I did with you, it just felt right. Now I know I did a good thing, because I trust my baby with everything I've got.</p><p>You know, you brought the kid in me, who died a long time ago, back to life. And I'm so grateful to have you, baby. Thank you for sharing your secrets, insecurities, love, and loyalty with me.</p><p>Baby, I want this dream, this story that I created here, to become reality. I wanna experience every type of music in my music taste with you. I wanna become successful for you and with you. I wanna grow with you.</p><p>And after this little time we've spent getting to know each other, I can say that you are my home, my safe space, and my most precious treasure.</p><p>Help me, baby, to become better. Teach me to be better, love. I'll do the same for you. You motivate me to work, and that's how I was able to complete all of this in three days, lol.</p><p>If I could be by your side right now, all I'd want to do is listen to some slow jazz while holding you so close to me that your exhale would become my inhale.</p><p>I haven't met you yet, but I already know what my New Year's resolutions and birthday wish are going to be, baby.</p><p>This will be our first New Year together, and this is just a small gesture from my side. It's the most I can do at this point. The most important thing I can give you right now is my time and effort. I hope you don't mind. I'll get you the expensive, materialistic things later. I promise.</p><p>I know I joke around a lot, and most of my jokes are unfunny asf. Still, you laugh, and I'm just happy that I get to make you laugh. So I'll never stop making unfunny jokes, okay, bacha? OKAY.</p><p>Stopping the yap now.</p><p>I want your help, baby. Help me always stay on track, and help me maintain this relationship. You have my everything. I'm all in, baby. I know you are too, and that's what makes me proud: knowing that my baby trusts me and is so loyal and grateful to have me in her company.</p><p>I love you, my sugar, my Mimi.</p><p>I hope you like this. If not, you can directly complain to Red. You know where to find him.</p><p>ALSO, BIG MAC AND WHOPPER DELUXE AREN'T THAT BAD OF NAMES. 😭</p><p>And I miss Coca-Cola and momo too. 🤘🏻🤘🏻🤘🏻❤️</p>
+<div class="letter-signoff">— Your Red ❤️</div>
+</div>
+</div>
+</section>
+<style>
+.letter-section .extra-inner{width:min(100%,980px);gap:22px}
+.letter-section .extra-image{width:min(100%,900px);max-height:none;max-height:62vh;object-fit:contain;border-radius:14px;box-shadow:0 18px 55px #0009}
+.letter-card{width:min(100%,850px);box-sizing:border-box;background:#fff8ed;color:#2b1b20;border:2px solid #d7b98c;border-radius:16px;padding:clamp(22px,4vw,48px);box-shadow:0 18px 55px #0008;font-family:Georgia,'Times New Roman',serif;font-size:clamp(15px,1.5vw,18px);line-height:1.8;text-align:left;white-space:normal}
+.letter-card p{margin:0 0 1.05em}.letter-card p:first-of-type{font-weight:700;font-size:1.12em}.letter-kicker{font-family:'Press Start 2P',monospace;font-size:clamp(9px,1.1vw,12px);line-height:1.8;text-align:center;color:#8b334d;margin-bottom:26px}.letter-signoff{font-weight:700;text-align:right;color:#8b334d;margin-top:24px;font-size:1.1em}
+</style>
+<section aria-label="A kiss that is due" class="story-extra story-tall"><img alt="Red and Mimi sharing a kiss at sunset, surrounded by little hearts" class="extra-bg" decoding="async" loading="lazy" src="assets/image-17.webp"/><div class="extra-inner"><h2 class="extra-title">A KISS THAT’S DUE ♡</h2><img alt="Red and Mimi sharing a kiss at sunset, surrounded by little hearts" class="extra-image" decoding="async" loading="lazy" src="assets/image-17.webp"/><div class="extra-bubble"><p>YEP. IT’S DUE. 😚</p><p>I’m counting all the kisses you haven’t given me on our calls.</p><p>I’ll just keep count, add a MASSIVEEEEEEEEE amount of interest, and collect every single one when we finally meet. 💋</p><p>I LOVE YOU. PUCCHI ATTACKKKKKKKKKKK! ❤️</p><p>GIMME A KISS AFTER YOU READ THIS, BTW. NEEDED.</p></div></div></section><section aria-label="One last thing from Red" class="story-extra story-tall"><img alt="" class="extra-bg" decoding="async" loading="lazy" src="assets/image-18.webp"/><div class="extra-inner"><h2 class="extra-title">I LOVE YOU BABY, INFINITY TO PLUS ♡</h2><img alt="Red in a tuxedo, reaching out with a handkerchief, with a message for Mimi" class="extra-image" decoding="async" loading="lazy" src="assets/image-18.webp"/><div class="extra-bubble"><p>I LOVE YOU, BABY. INFINITY TO PLUS. ❤️</p><p>I wanted to write more in that letter, but I mean, I can just tell you myself here.</p><p>A napkin, in case this made you drop a tear. Hehe. MWAH. 💋</p><p>Let's talk on the call and play Roblox today, and all the rest of the days we have left.</p><p>I LOVE YOU, MIMI. ♡</p></div></div></section></body></html>
